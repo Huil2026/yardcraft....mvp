@@ -1,0 +1,6 @@
+{
+  "name": "YardCraft",
+  "description": "An interactive 3D third-person voxel RPG adventure where players explore a Jamaican district as the Yard King, speak with residents, gather supplies, kick footballs, and build structural upgrades.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
